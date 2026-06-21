@@ -1,0 +1,51 @@
+username,email,country,registration_date
+user_001,user1@gmail.com,UK,2024-01-13
+user_002,user2@gmail.com,Germany,2024-05-05
+user_003,user3@gmail.com,Spain,2024-03-12
+user_004,user4@gmail.com,UK,2024-12-12
+user_005,user5@gmail.com,Italy,2024-02-14
+user_006,user6@gmail.com,Japan,2024-08-04
+user_007,user7@gmail.com,USA,2024-01-16
+user_008,user8@gmail.com,UK,2024-04-21
+user_009,user9@gmail.com,Spain,2024-09-15
+user_010,user10@gmail.com,Japan,2024-01-14
+user_011,user11@gmail.com,Italy,2024-04-11
+user_012,user12@gmail.com,Italy,2024-08-02
+user_013,user13@gmail.com,Spain,2024-08-17
+user_014,user14@gmail.com,Japan,2024-05-22
+user_015,user15@gmail.com,USA,2025-01-23
+user_016,user16@gmail.com,Canada,2024-12-23
+user_017,user17@gmail.com,Sweden,2024-06-23
+user_018,user18@gmail.com,Germany,2024-03-20
+user_019,user19@gmail.com,Spain,2025-05-05
+user_020,user20@gmail.com,South Korea,2024-02-22
+user_021,user21@gmail.com,UK,2024-07-13
+user_022,user22@gmail.com,UK,2024-07-02
+user_023,user23@gmail.com,South Korea,2024-11-05
+user_024,user24@gmail.com,Germany,2025-02-17
+user_025,user25@gmail.com,USA,2025-01-08
+user_026,user26@gmail.com,France,2024-10-01
+user_027,user27@gmail.com,UK,2025-05-13
+user_028,user28@gmail.com,Sweden,2024-02-10
+user_029,user29@gmail.com,Italy,2024-05-30
+user_030,user30@gmail.com,Japan,2025-03-29
+user_031,user31@gmail.com,South Korea,2024-10-22
+user_032,user32@gmail.com,Spain,2024-12-26
+user_033,user33@gmail.com,UK,2024-01-24
+user_034,user34@gmail.com,Spain,2025-01-30
+user_035,user35@gmail.com,Germany,2024-02-10
+user_036,user36@gmail.com,Spain,2025-03-19
+user_037,user37@gmail.com,UK,2024-07-13
+user_038,user38@gmail.com,Germany,2024-08-20
+user_039,user39@gmail.com,South Korea,2024-03-24
+user_040,user40@gmail.com,South Korea,2024-06-30
+user_041,user41@gmail.com,Spain,2024-12-09
+user_042,user42@gmail.com,Germany,2024-12-25
+user_043,user43@gmail.com,UK,2024-11-07
+user_044,user44@gmail.com,Canada,2024-09-30
+user_045,user45@gmail.com,Spain,2024-03-24
+user_046,user46@gmail.com,France,2024-07-13
+user_047,user47@gmail.com,Germany,2025-04-18
+user_048,user48@gmail.com,Italy,2024-04-22
+user_049,user49@gmail.com,South Korea,2025-03-07
+user_050,user50@gmail.com,USA,2024-04-27

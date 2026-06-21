@@ -1,0 +1,7 @@
+plan_name,price,max_quality
+Free,0.0,720p
+Basic,9.99,1080p
+Premium,19.99,4K
+Family,29.99,4K+HDR
+Student,4.99,1080p
+Ultra,49.99,8K
